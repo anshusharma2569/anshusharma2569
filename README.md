@@ -4,9 +4,9 @@
 
 `˚｡⋆ stardust in my semicolons ⋆｡˚`
 
-<img src="banner.jpeg" width="600" alt="my banner">
+<img src="banner.gif" width="600" alt="my banner">
 
-i'm a student learning web development and AI.
+building my way into web and AI.
 
 </div>
 
